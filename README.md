@@ -110,7 +110,7 @@ TaskFlow-Manager/
 
 ### Step 1: Clone and Navigate
 ```bash
-git clone https://github.com/MDMahin2007/TaskFlow-Manager.git
+git clone https://github.com/mahin-uddin01/TaskFlow-Manager.git
 cd TaskFlow-Manager
 ```
 
